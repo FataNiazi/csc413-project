@@ -1,0 +1,257 @@
+env,result,seconds,furthest_stage,handed_off,ring_to_goal_mm,ring_to_peg_mm,ring_height_mm,ring_tilt_deg,held_by_arm1,held_by_arm2,fixed_error_mm,fixed_error_xy_mm,fixed_error_yaw_deg,steps
+0,success,18.48,ring seated,True,43.9,2.0,8.8,13.0,False,False,3.72,0.42,0.1,924
+1,success,22.5,arm 2 lifting,True,52.4,3.4,6.5,3.7,False,False,3.7,3.53,0.4,1125
+2,time_out,40.0,arm 1 lifting,False,45.8,0.8,6.0,0.0,False,False,3.56,3.56,-4.2,2000
+3,success,33.82,ring seated,True,52.8,3.4,6.8,4.1,False,False,2.87,2.66,1.2,1691
+4,success,17.54,ring seated,True,47.6,3.3,6.1,0.6,False,False,4.18,3.01,-7.8,877
+5,time_out,40.0,arm 2 lifting,True,9.6,58.8,0.3,1.8,False,False,4.92,3.59,-3.9,2000
+6,success,16.26,ring seated,True,48.0,3.9,7.8,9.8,False,False,2.46,2.12,-0.0,813
+7,success,23.22,ring seated,True,52.2,1.8,6.7,3.7,False,False,2.19,2.18,-2.2,1161
+8,success,13.04,ring seated,True,52.4,1.8,6.2,2.0,False,False,1.27,1.05,10.5,652
+9,success,17.9,ring seated,True,43.8,3.2,6.7,4.8,False,False,3.79,1.94,-5.4,895
+10,success,32.8,arm 2 lifting,True,46.0,2.5,6.0,0.0,False,False,3.26,2.58,-5.3,1640
+11,success,16.98,ring seated,True,47.0,2.0,6.4,2.9,False,False,1.3,1.18,4.0,849
+12,success,17.88,ring seated,True,46.0,3.5,8.1,10.4,False,False,5.08,3.98,-8.6,894
+13,success,14.5,ring seated,True,52.0,1.4,6.8,4.3,False,False,2.19,2.04,-2.5,725
+14,success,20.0,ring seated,True,46.6,2.3,6.0,0.4,False,False,1.84,1.59,1.1,1000
+15,success,16.8,ring seated,True,49.2,2.0,7.4,7.5,False,False,1.78,0.96,-4.2,840
+16,success,14.62,ring seated,True,53.5,1.9,6.4,2.2,False,False,2.74,2.7,0.4,731
+17,time_out,40.0,arm 1 lifting,False,48.6,3.6,6.0,0.0,False,False,2.79,1.2,1.1,2000
+18,time_out,40.0,arm 2 reaching / grasping,True,9.6,54.2,7.4,90.8,False,False,2.97,2.27,-1.6,2000
+19,time_out,40.0,arm 2 lifting,True,3.3,55.8,0.4,0.0,False,False,3.19,3.17,5.7,2000
+20,success,14.26,ring seated,True,49.0,3.1,7.0,5.9,False,False,2.2,1.11,-2.9,713
+21,success,23.52,ring seated,True,48.9,2.3,6.0,0.0,False,False,3.42,3.41,2.5,1176
+22,success,16.32,ring seated,True,46.1,3.0,6.8,4.3,False,False,4.08,4.04,-1.2,816
+23,success,15.34,ring seated,True,47.9,0.6,7.0,5.8,False,False,1.5,1.49,-0.4,767
+24,success,20.66,ring seated,True,46.8,1.3,6.5,3.8,False,False,1.41,1.15,-6.9,1033
+25,success,16.2,arm 2 reaching / grasping,True,49.5,2.1,6.1,0.9,False,False,4.1,3.65,-6.6,810
+26,success,14.56,arm 2 lifting,True,52.2,2.0,6.3,2.0,False,False,4.04,2.09,3.1,728
+27,time_out,40.0,arm 2 lifting,True,16.7,63.4,0.2,1.3,False,False,3.95,1.39,7.1,2000
+28,success,14.98,arm 2 lifting,True,57.0,1.9,6.0,0.0,False,False,1.91,0.9,0.2,749
+29,success,31.38,ring seated,True,52.8,1.5,7.8,9.8,False,False,2.65,2.21,-2.5,1569
+30,success,17.78,arm 2 reaching / grasping,True,46.9,0.5,7.0,5.7,False,False,1.66,1.32,0.7,889
+31,success,18.74,ring seated,True,49.9,3.3,6.4,2.0,False,False,2.91,2.64,3.9,937
+32,time_out,40.0,arm 1 lifting,False,47.1,1.9,26.6,47.7,False,False,4.16,4.08,2.4,2000
+33,time_out,40.0,arm 1 reaching / grasping,False,53.2,3.9,6.0,0.0,False,False,5.73,4.73,-3.4,2000
+34,success,17.04,ring seated,True,51.3,2.2,7.1,5.4,False,False,4.06,3.19,1.0,852
+35,success,14.44,ring seated,True,51.3,2.9,8.7,10.6,False,False,2.94,1.72,4.1,722
+36,success,16.98,ring seated,True,46.6,2.7,7.3,6.9,False,False,1.64,1.62,6.9,849
+37,success,19.42,ring seated,True,51.0,2.1,6.7,5.4,False,False,2.18,2.13,-0.4,971
+38,success,15.14,ring seated,True,49.6,1.7,6.6,3.8,False,False,1.59,1.58,1.2,757
+39,success,17.14,ring seated,True,48.5,2.9,6.5,2.8,False,False,3.32,2.68,4.7,857
+40,success,20.16,ring seated,True,52.7,0.7,7.4,2.4,False,False,2.99,1.97,2.6,1008
+41,success,19.02,ring seated,True,50.4,3.4,6.5,2.7,False,False,4.15,2.48,-1.6,951
+42,time_out,40.0,arm 1 lifting,False,49.0,1.6,7.6,13.2,False,False,4.85,4.85,-7.5,2000
+43,success,17.56,ring seated,True,45.0,0.8,6.2,1.2,False,False,1.41,1.05,-4.7,878
+44,time_out,40.0,arm 2 reaching / grasping,True,36.1,14.8,13.2,90.0,False,False,3.27,3.27,-12.1,2000
+45,success,18.34,arm 2 lifting,True,50.0,1.0,6.0,0.0,False,False,2.58,0.78,7.3,917
+46,time_out,40.0,arm 1 reaching / grasping,False,38.3,8.6,13.2,90.0,False,False,3.26,2.32,3.2,2000
+47,time_out,40.0,arm 2 lifting,True,11.5,61.0,0.3,1.5,False,False,3.51,2.36,2.1,2000
+48,time_out,40.0,arm 1 lifting,False,47.3,3.0,6.0,0.0,False,False,3.52,3.36,-4.3,2000
+49,success,17.18,ring seated,True,51.6,2.4,6.8,3.8,False,False,2.4,2.32,2.1,859
+50,success,17.36,arm 2 lifting,True,49.0,0.5,6.0,0.0,False,False,1.67,1.52,0.1,868
+51,time_out,40.0,arm 1 lifting,False,48.2,3.1,6.0,0.0,False,False,3.19,3.13,-2.0,2000
+52,time_out,40.0,arm 1 lifting,False,50.7,3.5,6.0,0.0,False,False,4.44,4.44,11.9,2000
+53,success,15.42,ring seated,True,53.7,1.7,6.7,3.6,False,False,1.16,0.56,-0.7,771
+54,success,36.32,ring seated,True,55.3,1.5,7.0,7.9,False,False,1.85,1.17,-15.0,1816
+55,success,15.12,ring seated,True,50.9,1.8,7.1,5.4,False,False,1.57,1.56,4.1,756
+56,success,16.42,ring seated,True,51.9,1.9,6.3,1.8,False,False,4.56,3.86,2.5,821
+57,success,22.22,ring seated,True,48.8,3.4,6.1,1.0,False,False,6.64,1.73,-1.9,1111
+58,success,27.38,ring seated,True,48.1,1.1,6.5,2.8,False,False,2.06,0.44,0.8,1369
+59,success,15.6,ring seated,True,48.1,2.6,7.5,7.7,False,False,2.52,1.21,6.5,780
+60,success,15.98,ring seated,True,50.9,2.7,6.2,1.6,False,False,4.39,3.88,-5.0,799
+61,time_out,40.0,arm 1 reaching / grasping,False,48.4,3.9,6.0,0.0,False,False,6.75,5.88,9.7,2000
+62,success,14.5,ring seated,True,51.9,1.5,6.8,4.3,False,False,1.46,0.7,-3.7,725
+63,success,13.6,ring seated,True,47.6,2.8,6.3,1.7,False,False,1.96,1.87,-2.1,680
+64,success,14.26,ring seated,True,49.3,1.4,6.4,2.7,False,False,3.03,2.11,-1.3,713
+65,time_out,40.0,arm 1 lifting,False,44.9,2.9,6.0,0.0,False,False,3.29,3.16,0.2,2000
+66,success,35.38,arm 2 reaching / grasping,True,51.5,3.9,7.5,11.4,False,False,2.43,2.15,-9.2,1769
+67,time_out,40.0,arm 2 lifting,True,13.5,60.0,0.3,1.5,False,False,2.79,2.05,4.4,2000
+68,success,15.1,ring seated,True,53.0,3.6,7.8,3.0,False,False,3.33,3.1,-6.3,755
+69,success,15.16,ring seated,True,54.6,2.0,6.0,0.1,False,False,3.52,2.04,-11.4,758
+70,success,18.22,ring seated,True,48.7,3.5,6.3,1.6,False,False,2.94,2.75,-7.6,911
+71,success,14.78,ring seated,True,53.1,1.7,6.5,3.2,False,False,1.49,1.48,2.4,739
+72,success,14.42,ring seated,True,51.4,0.9,7.4,7.2,False,False,1.41,0.51,4.7,721
+73,arm_contact,37.04,arm 2 reaching / grasping,True,4.9,46.5,0.4,0.0,False,False,3.54,3.29,0.9,1852
+74,success,27.42,ring seated,True,53.9,1.0,6.5,7.4,False,False,2.38,2.01,1.0,1371
+75,success,15.44,ring seated,True,55.5,3.9,6.8,4.4,False,False,4.44,4.43,-2.1,772
+76,success,14.54,arm 2 lifting,True,53.2,2.8,6.5,4.0,False,False,2.49,2.31,-1.4,727
+77,success,18.5,ring seated,True,55.2,1.4,6.1,1.3,False,False,1.22,0.92,4.8,925
+78,success,14.12,arm 2 reaching / grasping,True,45.4,1.6,6.1,1.5,False,False,1.74,1.69,-3.9,706
+79,time_out,40.0,arm 1 reaching / grasping,False,56.0,2.5,6.0,0.0,False,False,4.37,3.84,3.5,2000
+80,success,26.06,ring seated,True,50.0,1.7,6.0,0.1,False,False,3.5,3.24,3.4,1303
+81,success,23.08,ring seated,True,47.8,0.6,6.6,3.4,False,False,1.71,1.69,-2.3,1154
+82,success,19.32,ring seated,True,51.3,0.2,6.4,2.6,False,False,2.31,0.9,-0.3,966
+83,success,34.16,arm 2 reaching / grasping,True,46.9,1.1,8.0,5.7,False,False,2.83,0.29,-7.2,1708
+84,success,20.34,ring seated,True,49.0,3.0,8.5,3.7,False,False,3.06,1.97,6.1,1017
+85,success,17.64,ring seated,True,47.3,0.7,8.9,4.1,False,False,1.35,1.05,6.0,882
+86,time_out,40.0,arm 1 setting down,False,45.0,0.5,6.0,0.0,False,False,0.94,0.44,-2.5,2000
+87,arm_contact,29.16,arm 2 reaching / grasping,True,11.8,48.0,0.3,1.7,False,False,3.46,3.41,0.4,1458
+88,success,15.18,ring seated,True,53.6,2.1,7.2,6.4,False,False,2.48,1.95,-7.2,759
+89,success,23.9,ring seated,True,52.0,0.5,7.0,5.5,False,False,3.58,1.46,3.8,1195
+90,success,15.1,ring seated,True,49.9,3.2,6.0,0.1,False,False,3.97,3.87,2.6,755
+91,time_out,40.0,arm 1 setting down,False,1.7,48.8,7.6,90.0,False,False,3.25,2.83,-7.5,2000
+92,success,13.8,ring seated,True,50.6,1.3,6.0,0.1,False,False,1.21,1.04,-2.0,690
+93,success,24.34,ring seated,True,53.8,3.8,6.7,5.2,False,False,2.25,2.18,-3.9,1217
+94,success,23.28,ring seated,True,53.0,3.9,6.9,4.7,False,False,3.85,3.82,-5.2,1164
+95,success,23.9,arm 2 reaching / grasping,True,55.7,3.8,8.3,13.7,False,False,4.01,3.74,-1.1,1195
+96,time_out,40.0,arm 1 lifting,False,51.7,1.0,24.8,2.5,True,False,4.05,3.37,0.7,2000
+97,success,15.24,ring seated,True,52.2,0.7,7.0,6.8,False,False,0.81,0.7,0.6,762
+98,success,29.36,ring seated,True,53.5,1.6,6.0,0.2,False,False,1.19,0.48,5.6,1468
+99,success,22.46,ring seated,True,47.9,2.6,7.4,7.1,False,False,3.52,0.74,-4.3,1123
+100,success,38.92,ring seated,True,50.4,0.5,6.7,4.5,False,False,1.18,0.88,4.7,1946
+101,success,17.86,arm 2 lifting,True,46.9,1.2,6.1,0.5,False,False,2.09,1.61,-6.3,893
+102,arm_contact,20.72,arm 2 inserting,True,51.3,2.1,26.5,46.3,False,False,3.95,3.09,-0.4,1036
+103,success,18.14,ring seated,True,47.2,2.1,6.8,2.2,False,False,2.7,2.36,5.8,907
+104,time_out,40.0,arm 2 lifting,True,5.4,52.6,0.4,0.0,False,False,1.64,1.58,6.2,2000
+105,success,13.96,arm 2 reaching / grasping,True,51.8,1.2,6.1,1.0,False,False,1.67,1.08,0.2,698
+106,success,14.36,ring seated,True,50.8,2.7,7.5,8.0,False,False,1.38,1.19,0.6,718
+107,success,36.58,arm 2 lifting,True,48.4,0.7,6.0,0.1,False,False,5.38,0.92,-0.9,1829
+108,success,16.32,ring seated,True,46.7,2.7,8.0,3.5,False,False,3.72,2.73,12.5,816
+109,success,24.08,ring seated,True,52.4,3.0,6.3,2.6,False,False,2.57,1.98,4.6,1204
+110,success,16.0,ring seated,True,48.3,1.6,6.1,0.6,False,False,1.39,1.04,-3.1,800
+111,time_out,40.0,arm 2 lifting,True,8.2,58.6,0.4,0.1,False,False,3.98,3.96,-4.4,2000
+112,time_out,40.0,arm 1 reaching / grasping,False,53.9,3.5,6.0,0.0,False,False,6.92,6.92,0.9,2000
+113,time_out,40.0,arm 2 reaching / grasping,True,11.4,40.8,7.6,90.8,False,False,2.78,0.64,-9.1,2000
+114,success,20.74,ring seated,True,49.4,0.5,6.4,2.7,False,False,0.96,0.51,2.9,1037
+115,success,16.98,ring seated,True,48.7,0.7,7.2,6.0,False,False,1.97,1.36,-0.4,849
+116,success,14.78,ring seated,True,45.8,1.1,6.0,0.0,False,False,1.81,1.42,-3.2,739
+117,success,35.32,arm 2 lifting,True,54.0,0.7,6.3,1.9,False,False,3.74,1.37,-4.8,1766
+118,time_out,40.0,arm 1 reaching / grasping,False,53.2,3.8,6.0,0.0,False,False,4.01,3.96,-7.7,2000
+119,success,16.78,ring seated,True,43.0,3.3,6.3,2.4,False,False,4.79,2.43,6.9,839
+120,success,21.92,ring seated,True,46.0,3.3,7.6,8.2,False,False,2.47,2.33,1.4,1096
+121,success,17.98,ring seated,True,50.3,3.0,5.9,0.4,False,False,3.63,3.52,-7.5,899
+122,success,16.32,arm 2 lifting,True,51.7,2.8,6.8,4.1,False,False,2.34,2.19,0.7,816
+123,success,32.66,arm 2 lifting,True,50.4,2.5,6.0,0.0,False,False,5.6,4.16,-8.6,1633
+124,time_out,40.0,arm 1 lifting,False,53.0,2.9,6.0,0.0,False,False,4.52,3.05,-2.8,2000
+125,success,22.58,ring seated,True,49.8,1.4,6.0,0.0,False,False,3.43,3.22,-2.7,1129
+126,arm_contact,39.86,arm 2 lifting,True,6.9,55.5,4.8,38.6,False,False,4.66,4.08,-5.2,1993
+127,success,13.88,arm 2 reaching / grasping,True,51.1,1.5,6.2,1.1,False,False,3.37,1.85,-2.8,694
+128,time_out,40.0,arm 1 reaching / grasping,False,50.1,3.9,6.2,1.5,False,False,6.36,6.24,-11.8,2000
+129,time_out,40.0,arm 1 reaching / grasping,False,57.0,3.8,6.0,0.0,False,False,4.39,3.9,3.8,2000
+130,success,14.94,ring seated,True,48.8,1.4,6.9,7.2,False,False,2.0,1.64,1.5,747
+131,success,13.46,ring seated,True,49.1,1.8,6.8,5.7,False,False,0.52,0.51,-5.3,673
+132,success,16.06,ring seated,True,46.8,3.0,7.2,3.4,False,False,1.95,1.84,2.3,803
+133,success,19.58,arm 2 lifting,True,51.0,2.3,6.1,0.7,False,False,3.55,2.91,0.4,979
+134,success,16.38,ring seated,True,49.5,1.5,8.7,5.2,False,False,3.37,1.26,-4.3,819
+135,success,25.2,ring seated,True,51.0,2.7,6.2,1.2,False,False,3.33,2.59,5.6,1260
+136,time_out,40.0,arm 1 reaching / grasping,False,49.5,3.8,6.0,0.0,False,False,8.03,7.88,3.1,2000
+137,time_out,40.0,arm 2 lifting,True,7.5,51.7,0.4,0.1,False,False,2.26,2.26,7.7,2000
+138,success,13.24,ring seated,True,54.7,3.1,6.0,0.0,False,False,2.43,2.4,-0.1,662
+139,success,13.6,ring seated,True,49.9,1.0,6.3,1.7,False,False,1.56,1.25,-5.5,680
+140,success,33.6,arm 2 lifting,True,52.4,1.9,6.0,0.1,False,False,1.69,1.66,-1.1,1680
+141,success,25.16,ring seated,True,47.0,0.8,6.6,3.3,False,False,0.86,0.76,0.6,1258
+142,success,13.98,ring seated,True,53.7,1.3,7.4,5.6,False,False,1.65,1.39,0.8,699
+143,time_out,40.0,arm 2 reaching / grasping,True,1.7,46.8,0.4,0.0,False,False,3.0,2.85,-3.5,2000
+144,time_out,40.0,arm 1 lifting,False,47.9,2.0,6.0,0.0,False,False,3.31,3.11,-3.2,2000
+145,success,17.96,ring seated,True,46.2,3.9,7.0,5.2,False,False,2.73,2.73,-1.7,898
+146,success,14.68,ring seated,True,52.0,2.4,6.2,1.5,False,False,2.88,1.63,-5.1,734
+147,success,16.3,ring seated,True,47.5,0.4,6.9,4.7,False,False,3.58,3.15,-6.6,815
+148,time_out,40.0,arm 2 carrying to peg,True,35.7,14.6,40.9,3.6,False,True,1.51,1.26,-3.7,2000
+149,success,19.88,ring seated,True,47.2,3.2,7.2,5.2,False,False,4.37,2.21,-4.3,994
+150,time_out,40.0,arm 2 reaching / grasping,True,11.5,56.3,7.6,91.7,False,False,3.44,2.45,-0.6,2000
+151,success,14.9,ring seated,True,53.2,2.3,7.4,6.7,False,False,4.7,3.2,2.6,745
+152,success,23.62,ring seated,True,45.9,1.4,8.1,3.1,False,False,3.32,3.18,6.6,1181
+153,success,24.62,ring seated,True,46.2,2.9,8.4,2.6,False,False,2.11,0.78,-1.2,1231
+154,success,25.86,ring seated,True,51.8,2.3,7.1,6.6,False,False,4.02,1.77,5.9,1293
+155,time_out,40.0,arm 1 reaching / grasping,False,50.4,2.2,6.0,0.0,False,False,7.03,2.21,-1.9,2000
+156,success,17.24,ring seated,True,52.3,2.1,6.7,4.1,False,False,2.54,2.43,4.8,862
+157,success,23.12,ring seated,True,47.4,1.2,6.9,6.9,False,False,1.43,1.37,4.4,1156
+158,time_out,40.0,arm 2 lifting,True,4.1,53.6,0.4,0.0,False,False,3.24,3.01,-6.3,2000
+159,success,14.36,arm 2 lifting,True,49.0,2.9,6.4,3.4,False,False,2.29,2.26,-2.8,718
+160,time_out,40.0,arm 2 lifting,True,10.1,59.6,0.3,1.9,False,False,4.93,4.84,6.0,2000
+161,time_out,40.0,arm 2 lifting,True,11.1,59.2,0.3,1.5,False,False,4.81,3.97,-4.3,2000
+162,success,23.82,ring seated,True,47.2,1.1,7.4,9.3,False,False,1.97,1.95,-2.6,1191
+163,success,17.18,ring seated,True,54.0,2.0,6.4,2.4,False,False,1.9,1.9,-7.9,859
+164,success,16.42,ring seated,True,51.8,1.0,6.5,3.3,False,False,1.41,0.45,1.8,821
+165,success,23.02,ring seated,True,49.5,1.6,7.6,5.9,False,False,3.67,3.65,-2.0,1151
+166,success,35.7,arm 2 lifting,True,52.9,1.5,6.0,0.1,False,False,1.8,1.63,-2.1,1785
+167,time_out,40.0,arm 1 reaching / grasping,False,54.9,3.9,6.0,0.0,False,False,4.47,4.3,-2.1,2000
+168,time_out,40.0,arm 1 lifting,False,48.2,2.8,6.0,0.0,False,False,1.97,1.92,4.5,2000
+169,time_out,40.0,arm 1 lifting,False,49.5,3.7,34.4,2.5,True,False,4.11,2.54,-1.4,2000
+170,success,39.18,arm 2 lifting,True,46.2,1.7,6.0,0.0,False,False,4.39,1.8,-2.5,1959
+171,success,14.78,ring seated,True,45.4,0.8,6.0,0.0,False,False,2.45,1.54,2.4,739
+172,success,15.34,ring seated,True,46.0,1.8,7.2,6.6,False,False,1.8,0.32,-8.3,767
+173,time_out,40.0,arm 2 reaching / grasping,True,4.8,54.0,0.4,0.0,False,False,4.99,4.99,-3.7,2000
+174,success,14.36,ring seated,True,49.7,1.7,6.0,0.0,False,False,2.54,1.53,9.4,718
+175,success,24.04,arm 2 lifting,True,52.0,3.8,6.2,0.5,False,False,3.72,3.54,4.1,1202
+176,arm_contact,20.36,arm 2 inserting,True,50.9,1.9,26.8,47.8,False,False,4.12,4.1,-8.5,1018
+177,success,19.28,ring seated,True,52.9,3.1,6.5,3.0,False,False,2.51,2.45,2.9,964
+178,time_out,40.0,arm 2 inserting,True,44.5,4.3,13.2,90.0,False,False,4.62,4.61,-5.9,2000
+179,success,14.92,arm 2 lifting,True,51.2,2.7,6.4,2.8,False,False,2.92,2.91,-1.6,746
+180,arm_contact,20.8,arm 2 lifting,True,7.1,47.8,7.0,66.3,False,False,2.09,1.67,-12.1,1040
+181,time_out,40.0,arm 2 lifting,True,4.8,43.4,7.6,90.0,False,False,1.86,1.77,4.8,2000
+182,success,19.5,ring seated,True,44.4,1.1,8.2,10.5,False,False,2.39,1.93,3.9,975
+183,success,13.78,ring seated,True,50.2,0.6,6.2,1.4,False,False,2.34,1.14,2.7,689
+184,success,18.08,ring seated,True,49.7,1.6,6.1,0.7,False,False,2.37,2.36,4.6,904
+185,success,13.5,arm 2 reaching / grasping,True,51.7,2.3,6.8,2.8,False,False,3.24,1.65,-5.1,675
+186,success,13.46,ring seated,True,49.5,3.1,6.9,5.6,False,False,2.45,2.44,0.9,673
+187,time_out,40.0,arm 1 reaching / grasping,False,45.0,22.1,13.2,90.0,False,False,2.23,0.31,-3.0,2000
+188,success,16.42,arm 2 lifting,True,53.1,2.5,6.1,1.1,False,False,3.57,2.52,0.1,821
+189,success,20.94,arm 2 reaching / grasping,True,53.4,3.6,6.0,0.0,False,False,3.25,2.82,1.1,1047
+190,success,30.0,ring seated,True,52.4,3.7,6.1,0.7,False,False,3.63,3.41,-1.0,1500
+191,time_out,40.0,arm 1 reaching / grasping,False,48.9,4.0,6.1,0.6,False,False,4.27,4.27,1.7,2000
+192,success,14.4,ring seated,True,50.4,0.7,6.1,1.1,False,False,0.95,0.7,11.0,720
+193,success,17.06,ring seated,True,50.6,1.0,6.2,1.1,False,False,1.53,1.01,2.7,853
+194,success,22.52,ring seated,True,46.9,1.6,6.4,3.4,False,False,1.28,1.0,-1.1,1126
+195,success,16.82,arm 2 lifting,True,52.2,0.5,6.2,1.4,False,False,2.37,0.81,1.4,841
+196,success,16.44,arm 2 lifting,True,52.7,0.2,6.7,4.2,False,False,0.88,0.86,-0.3,822
+197,time_out,40.0,arm 1 reaching / grasping,False,53.5,3.5,6.0,0.0,False,False,6.38,4.12,-0.7,2000
+198,time_out,40.0,arm 1 reaching / grasping,False,45.6,4.1,6.2,1.2,False,False,5.24,4.41,12.4,2000
+199,success,17.68,ring seated,True,51.5,0.4,7.3,6.5,False,False,1.5,1.42,0.8,884
+200,success,16.58,ring seated,True,49.0,2.9,8.5,5.8,False,False,2.78,1.02,5.9,829
+201,success,14.2,ring seated,True,50.2,3.6,8.0,1.3,False,False,3.31,3.3,-2.8,710
+202,success,14.32,ring seated,True,51.0,3.8,6.0,0.1,False,False,2.25,2.21,-7.4,716
+203,time_out,40.0,arm 2 lifting,True,9.2,51.8,0.8,3.5,False,False,3.6,1.76,-4.3,2000
+204,time_out,40.0,arm 2 reaching / grasping,True,23.8,52.1,-0.0,0.0,False,False,6.07,2.98,-0.8,2000
+205,success,34.34,ring seated,True,55.0,3.0,8.1,5.1,False,False,2.74,1.97,-5.7,1717
+206,time_out,40.0,arm 2 inserting,True,44.4,1.7,21.0,2.7,False,True,3.29,3.2,-7.4,2000
+207,success,18.8,ring seated,True,49.8,1.9,6.4,2.1,False,False,1.96,1.78,10.1,940
+208,success,27.88,ring seated,True,53.0,2.4,6.2,1.9,False,False,1.97,1.9,-5.0,1394
+209,time_out,40.0,arm 2 lifting,True,13.3,62.1,0.3,2.0,False,False,4.4,2.18,-5.2,2000
+210,success,17.9,arm 2 lifting,True,56.3,1.7,6.6,5.2,False,False,5.14,1.18,-0.8,895
+211,success,32.86,ring seated,True,48.6,2.5,7.9,10.5,False,False,5.64,5.05,1.7,1643
+212,success,14.9,arm 2 lifting,True,51.7,2.1,6.2,1.7,False,False,4.83,0.96,2.0,745
+213,time_out,40.0,arm 1 lifting,False,56.7,3.7,6.0,0.0,False,False,4.82,4.7,-1.2,2000
+214,success,36.86,ring seated,True,45.9,2.6,6.5,3.1,False,False,4.23,2.56,-2.4,1843
+215,time_out,40.0,arm 2 reaching / grasping,True,4.8,45.3,6.7,61.5,False,False,4.89,4.3,10.3,2000
+216,success,16.98,ring seated,True,52.0,0.7,6.2,1.7,False,False,4.34,0.27,-2.6,849
+217,time_out,40.0,arm 1 setting down,False,0.4,48.1,7.6,90.0,False,False,5.35,4.6,1.5,2000
+218,time_out,40.0,arm 1 reaching / grasping,False,50.1,3.2,6.0,0.0,False,False,4.64,2.25,-9.8,2000
+219,success,18.76,ring seated,True,52.9,3.2,6.5,2.7,False,False,3.72,3.47,1.0,938
+220,success,21.24,ring seated,True,45.2,3.2,8.1,6.2,False,False,3.56,2.01,-0.5,1062
+221,time_out,40.0,arm 1 lifting,False,50.2,2.4,6.0,0.0,False,False,4.46,1.04,5.9,2000
+222,success,14.16,ring seated,True,47.6,3.6,6.1,0.5,False,False,1.28,1.28,1.7,708
+223,success,18.1,arm 2 lifting,True,48.1,1.3,8.4,5.1,False,False,1.13,0.53,-2.8,905
+224,success,14.3,ring seated,True,46.8,1.5,6.1,0.7,False,False,2.42,2.41,-10.6,715
+225,time_out,40.0,arm 2 lifting,True,46.2,20.5,13.2,89.9,False,False,5.55,5.09,-7.2,2000
+226,success,14.0,ring seated,True,53.1,1.6,6.0,0.0,False,False,2.3,1.83,5.9,700
+227,success,19.44,ring seated,True,51.3,1.6,6.0,0.0,False,False,2.81,2.14,-3.2,972
+228,success,35.74,arm 2 reaching / grasping,True,48.3,0.4,6.4,3.0,False,False,3.72,1.92,-4.0,1787
+229,time_out,40.0,arm 1 lifting,False,49.4,3.9,6.0,0.2,False,False,3.8,3.68,-8.5,2000
+230,time_out,40.0,arm 2 reaching / grasping,True,38.4,15.6,13.2,90.1,False,False,5.52,1.99,-4.1,2000
+231,success,19.54,arm 2 lifting,True,51.1,3.3,6.0,0.2,False,False,3.27,2.63,4.5,977
+232,time_out,40.0,arm 1 reaching / grasping,False,57.5,3.8,6.1,0.5,False,False,6.81,6.77,-1.0,2000
+233,success,17.4,ring seated,True,56.5,3.4,6.3,1.9,False,False,4.47,3.45,1.8,870
+234,time_out,40.0,arm 2 reaching / grasping,True,48.4,2.4,25.1,40.5,False,False,5.4,3.15,-9.3,2000
+235,time_out,40.0,arm 1 lifting,False,52.3,2.9,6.0,0.0,False,False,3.48,3.16,-0.0,2000
+236,success,33.9,ring seated,True,49.3,1.4,8.4,10.7,False,False,5.15,1.75,-2.3,1695
+237,success,20.72,ring seated,True,49.3,2.2,7.1,6.2,False,False,3.58,1.1,-5.9,1036
+238,success,15.02,ring seated,True,48.9,1.8,6.6,5.0,False,False,3.58,3.49,0.6,751
+239,time_out,40.0,arm 2 reaching / grasping,True,9.0,59.3,7.7,91.8,False,False,1.1,1.09,-1.6,2000
+240,success,16.28,arm 2 lifting,True,51.0,2.2,6.4,1.9,False,False,2.07,2.02,5.5,814
+241,success,14.86,arm 2 lifting,True,50.0,1.5,6.0,0.0,False,False,2.18,1.1,-5.2,743
+242,success,17.4,arm 2 lifting,True,50.3,3.1,6.1,1.1,False,False,1.69,1.62,-1.0,870
+243,success,23.22,ring seated,True,52.6,0.5,6.3,2.2,False,False,1.81,1.24,-2.7,1161
+244,success,15.62,ring seated,True,50.8,1.9,6.4,2.9,False,False,2.8,2.77,12.7,781
+245,success,18.46,ring seated,True,50.7,2.9,6.2,1.6,False,False,5.08,4.69,-5.4,923
+246,time_out,40.0,arm 2 lifting,True,7.1,45.9,7.6,89.9,False,False,2.47,2.47,7.8,2000
+247,success,24.02,ring seated,True,44.4,3.7,8.9,6.8,False,False,3.34,3.24,-0.9,1201
+248,success,15.76,ring seated,True,50.5,1.4,8.4,8.6,False,False,3.05,1.26,-0.1,788
+249,success,28.74,arm 2 lifting,True,43.6,3.0,7.6,12.2,False,False,3.26,2.6,-10.9,1437
+250,success,26.3,arm 2 reaching / grasping,True,53.1,3.0,6.5,2.6,False,False,4.18,4.14,-1.7,1315
+251,time_out,40.0,arm 1 lifting,False,54.3,2.0,26.7,47.5,False,False,4.51,4.24,-5.3,2000
+252,time_out,40.0,arm 2 lifting,True,4.1,44.4,7.6,5.7,False,True,1.89,1.45,-7.0,2000
+253,success,31.7,ring seated,True,49.0,2.7,6.0,0.0,False,False,2.69,2.6,-1.2,1585
+254,success,19.54,ring seated,True,46.5,1.9,6.8,6.2,False,False,2.49,2.38,1.3,977
+255,success,16.36,ring seated,True,55.5,1.1,5.9,0.6,False,False,0.37,0.34,8.6,818

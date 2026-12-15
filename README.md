@@ -42,7 +42,23 @@ learned action noise (8 values in the policy, 1 in the critic).
 
 **Architecture figure:** _to be added._
 
-**Examples (one successful, one unsuccessful):** _to be added._
+**Examples from the test episodes.** Four successful and four unsuccessful episodes of the
+hybrid (α = 0.5, trained without noise, seed 42), tested with 2 mm / 5° noise. They are the
+first four of each from one run of 256 episodes, shown at 2× speed.
+
+*Successful:* all four complete the handoff and put the ring back on the peg. Clip 3 takes
+about twice as long as the fastest one (33.8 s vs 17.5 s), because arm 1 needs several
+tries to lift the ring.
+
+![Four successful episodes](figures/examples_success.gif)
+
+*Unsuccessful:* all four run out of time (40 s).
+
+- **1 and 3:** arm 1 grips the ring but never gets it off the peg.
+- **2:** arm 1 delivers the ring. Arm 2 grips it but loses it, and it ends up on the floor next to the target.
+- **4:** arm 1 delivers the ring, but it tips onto its side and arm 2 cannot get a proper grip.
+
+![Four unsuccessful episodes](figures/examples_failure.gif)
 
 ## Data
 
@@ -111,7 +127,10 @@ its success rate varies a lot between seeds. The hybrid depends on α: with α =
 while α = 1.0 is faster but less reliable under noise. Noise mostly causes timeouts,
 likely because the controllers aim at the wrong spot: at 2 mm / 5° the position error
 (about 3–4.5 mm) is about as large as the play between the ring and the peg (about
-3.4 mm), so grasps and insertions can keep missing until the 40 s limit.
+3.4 mm), so grasps and insertions can keep missing until the 40 s limit. In the 256
+example episodes, the hybrid succeeded 89% of the time when the fixed error in the
+measured ring position was under 2 mm, but only 36% when it was over 5 mm
+([`results/task1_example_episodes.csv`](results/task1_example_episodes.csv)).
 
 ## Ethical considerations
 
@@ -141,7 +160,7 @@ Fata and Hardik also reviewed the other sections of the report.
 | `code/planner/` | the planner |
 | `code/scripts/` | evaluation, result tables and training run scripts |
 | `code/tests/` | planner tests |
-| `results/` | final results and training-curve data (CSV) |
+| `results/` | final results, training-curve data and the example episodes (CSV) |
 | `docs/` | how the reward was designed |
 | `state_information/` | early notes on the state each task needs |
 
