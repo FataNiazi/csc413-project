@@ -146,7 +146,7 @@ Fata A. Niazi, Hardik Narkhede, Austin Sunesh, Zhengbian Wang.
 **Who did what** _(draft, to be confirmed by each author)_
 
 - **Fata A. Niazi:** developed the planner, based on the cuArms approach, and its evaluation. Designed the ring-pose noise experiments and wrote the planner's noise model. Wrote the methods section of the report.
-- **Hardik Narkhede:** defined the task and configured the simulator. Worked on the initial hypotheses and experiment design, the PPO reward, and the hybrid policy. Set up training on the lab machines and ran training and evaluation in parallel across several GPUs.
+- **Hardik Narkhede:** defined the task and configured the simulator. Worked on the initial hypotheses and experiment design, the PPO reward, and the hybrid policy. Set up training on the lab machines and ran training and evaluation in parallel across several GPUs. Put together this repository and its README.
 - **Zhengbian (Jerry) Wang:** designed the PPO reward tuning experiments: 22 configurations testing reward weights, episode length and a time penalty. Wrote several sections of the report, checked the results against the hypotheses and shared the NeurIPS formatting with Austin.
 - **Austin Sunesh:** chose the training seeds for all policies. Planned the structure of the report and how to present the results, wrote several sections and shared the NeurIPS formatting with Jerry.
 
