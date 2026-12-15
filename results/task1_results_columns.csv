@@ -1,0 +1,21 @@
+column,meaning
+method,Planner only / PPO / Hybrid (planner action + alpha x PPO residual)
+alpha,hybrid residual scale; blank for planner and PPO
+train_noise,ring-pose noise (sigma position / sigma yaw) used during training; the planner has no training
+seed,training seed (42, 43, 44); the planner has none
+"test_noise_pos_mm, test_noise_yaw_deg","ring-pose noise sigma at evaluation: per-episode bias N(0,sigma) + per-step jitter N(0,sigma) on x, y, z and yaw; only the controllers see it"
+experiments,"which comparison the row belongs to: exp1 = trained without noise; exp2 = trained with 2 mm / 5 deg; h4 = training-noise sweep (none, 1/2.5, 2/5). The planner row is shared by all three"
+status,done = evaluated (every row)
+episodes,"episodes per cell: 1024 (256 envs x 4), deterministic policy, env seed 1 for every cell (same scenes for every method)"
+success_pct,% of episodes ending with the ring seated on the peg and arm 2 released
+success_ci95_pct,"half-width of the 95% Wilson interval for success, in percentage points (one seed)"
+collision_pct,% of episodes ended by arm-arm contact (the first contact ends the episode)
+collision_ci95_pct,"half-width of the 95% Wilson interval for collision, in percentage points"
+lost_pct,% of episodes ended by dropping the ring
+timeout_pct,% of episodes that hit the 40 s limit
+handoff_pct,% of episodes where the ring reached the handoff (arm 1 let go with the ring on the goal)
+time_to_success_*_s,"time to success over successful episodes: mean, median, 95th percentile (seconds)"
+slips_per_episode_*,"ring leaving a closed jaw: held last step, both pads off, jaw not opened by > 0.02 rad and no re-contact for 5 steps (0.1 s); mean, median, 95th percentile per episode"
+episodes_with_slip_pct,% of episodes with at least one slip
+wandb_run,W&B run id of the trained policy (project csc413-dual-psm)
+task1_results_summary.csv,"one row per configuration (method, alpha, train_noise, test noise): seeds = seeds averaged; <metric>_mean = mean over seeds, <metric>_std = sample standard deviation over seeds (blank for the planner, which has one run). time_to_success_* are averages of the per-seed values"

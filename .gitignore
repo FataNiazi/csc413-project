@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+wandb/
+*.pt
+results/t1_report/
+.DS_Store
