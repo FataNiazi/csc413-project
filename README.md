@@ -40,7 +40,9 @@ the value of each state and is only used in training.
 These are the weights and biases of the four linear layers in each network, plus the
 learned action noise (8 values in the policy, 1 in the critic).
 
-**Architecture figure:** _to be added._
+**Architecture of the hybrid**
+
+![Architecture diagram: the planner's action plus alpha times the residual policy's output, clipped and sent to the two arms](figures/architecture.png)
 
 **Examples from the test episodes.** Four successful and four unsuccessful episodes of the
 hybrid (α = 0.5, trained without noise, seed 42), tested with 2 mm / 5° noise. They are the
